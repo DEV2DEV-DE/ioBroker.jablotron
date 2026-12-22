@@ -1,8 +1,21 @@
 {
   "common": {
     "name": "jablotron",
-    "version": "0.1.10",
+    "version": "0.1.11",
     "news": {
+      "0.1.11": {
+        "en": "Cleaning up",
+        "de": "Aufräumen",
+        "ru": "Уборка",
+        "pt": "Limpando",
+        "nl": "Opruimen",
+        "fr": "Nettoyage",
+        "it": "Pulire",
+        "es": "Limpiando",
+        "pl": "Sprzątanie",
+        "uk": "прибирання",
+        "zh-cn": "正在清理"
+      },
       "0.1.10": {
         "en": "Updated test-matrix",
         "de": "Neue Testmatrix",
@@ -80,19 +93,6 @@
         "pl": "Aktualizacja zależności",
         "uk": "Оновлені залежності",
         "zh-cn": "更新的依赖关系"
-      },
-      "0.1.3": {
-        "en": "Catch EAI_AGAIN\nAutomatic refresh of session-id\nChanged headers to prevent caching\nCatch other HTTP errors",
-        "de": "Fang EAI_AGAIN\nAutomatische Erfrischung von Session-ID\nÄnderte Kopfzeilen, um das Caching zu verhindern\nAndere HTTP-Fehler einfangen",
-        "ru": "EAI_AGAIN\nАвтоматическое обновление сеанса-id\nИзмененные головки для предотвращения кэширования\nПоймать другие ошибки HTTP",
-        "pt": "Apanhar EAI_AGAIN\nAtualização automática de sessão-id\nCabeçalhos alterados para evitar caching\nPegue outros erros HTTP",
-        "nl": "EAI_AGAIN vangen\nAutomatisch vernieuwen van sessie-id\nVeranderde headers om caching te voorkomen\nAndere HTTP-fouten vangen",
-        "fr": "Capturer l'IAE\nActualisation automatique de session-id\nChangement d'en-têtes pour empêcher la mise en cache\nCapturer d'autres erreurs HTTP",
-        "it": "Prendi EAI_AGAIN\nRinfresco automatico di session-id\nIntestazioni modificate per prevenire il caching\nPrendi altri errori HTTP",
-        "es": "Coge EAI_AGAIN\nRefrigerio automático de la sesión-id\nCabeceras modificadas para prevenir el caché\nCaptura otros errores de HTTP",
-        "pl": "Połowy EAI _ AGAIN\nAutomatyczne odświeżanie session- id\nZmienione nagłówki, aby zapobiec buforowaniu\nZłap inne błędy HTTP",
-        "uk": "Кетч EAI_AGAIN\nАвтоматичне оновлення сеансу\nЗмінені заголовки для запобігання кешування\nКетч інші помилки HTTP",
-        "zh-cn": "抓住爱尔\n自动刷新会话编号\n更改了信头以防止缓存\n抓取其他 HTTP 错误"
       }
     },
     "titleLang": {

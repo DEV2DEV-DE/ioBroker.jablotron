@@ -1,7 +1,10 @@
 # Older changes
+## 0.1.6 (2025-03-10)
+* Dependencies updated
+
+
 ## 0.1.5 (2024-12-04)
 * Update to ESlint 9
-
 
 ## 0.1.4 (2024-11-06)
 * Updated dependencies
