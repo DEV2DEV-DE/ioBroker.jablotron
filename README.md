@@ -35,6 +35,9 @@ Report any bug, issue or request as a GitHub-Issue: https://github.com/DEV2DEV-D
 https://www.jablotron.com/de/katalog-produktu/alarme/jablotron-100/
 
 ## Changelog
+### **WORK IN PROGRESS **
+* Downgrade dependency for node
+
 ### 0.1.11 (2026-12-22)
 * Cleaning up
 
