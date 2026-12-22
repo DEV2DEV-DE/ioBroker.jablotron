@@ -1,8 +1,21 @@
 {
   "common": {
     "name": "jablotron",
-    "version": "0.1.9",
+    "version": "0.1.10",
     "news": {
+      "0.1.10": {
+        "en": "Updated test-matrix",
+        "de": "Neue Testmatrix",
+        "ru": "Обновленная тестовая матрица",
+        "pt": "Matriz de teste nova",
+        "nl": "Bijgewerkte testmatrix",
+        "fr": "Matrice de test mise à jour",
+        "it": "Test Matrix aggiornato",
+        "es": "Matriz de pruebas actualizada",
+        "pl": "Zaktualizowana matryca testowa",
+        "uk": "Оновлена тест-матриця",
+        "zh-cn": "更新的测试矩阵"
+      },
       "0.1.9": {
         "en": "Dependencies updated",
         "de": "Abhängigkeiten aktualisiert",

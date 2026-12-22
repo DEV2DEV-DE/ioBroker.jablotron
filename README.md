@@ -35,7 +35,7 @@ Report any bug, issue or request as a GitHub-Issue: https://github.com/DEV2DEV-D
 https://www.jablotron.com/de/katalog-produktu/alarme/jablotron-100/
 
 ## Changelog
-### **WORK IN PROGRESS**
+### 0.1.10 (2026-12-22)
 * Updated test-matrix
 
 ### 0.1.9 (2026-12-22)
@@ -51,9 +51,6 @@ https://www.jablotron.com/de/katalog-produktu/alarme/jablotron-100/
 
 ### 0.1.6 (2025-03-10)
 * Dependencies updated
-
-### 0.1.5 (2024-12-04)
-* Update to ESlint 9
 
 [Older changelogs can be found there](CHANGELOG_OLD.md)
 
