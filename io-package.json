@@ -1,8 +1,21 @@
 {
   "common": {
     "name": "jablotron",
-    "version": "0.1.12",
+    "version": "0.1.13",
     "news": {
+      "0.1.13": {
+        "en": "Fixed required node version",
+        "de": "Nötige Node-Version behoben",
+        "ru": "Исправлена требуемая версия узла",
+        "pt": "Versão fixa do nó exigido",
+        "nl": "Vaste versie van de vereiste node",
+        "fr": "Version à nœud fixe requis",
+        "it": "Nodo fisso richiesto",
+        "es": "Versión de nodo fija requerida",
+        "pl": "Naprawiono wymaganą wersję węzła",
+        "uk": "Виправлена необхідна версія вузла",
+        "zh-cn": "修复了所需的节点版本"
+      },
       "0.1.12": {
         "en": "Downgrade dependency for node",
         "de": "Abhängigkeit für Node herabstufen",

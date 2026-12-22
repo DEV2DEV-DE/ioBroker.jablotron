@@ -1,9 +1,12 @@
 # Older changes
+## 0.1.8 (2026-01-20)
+* New release including dependabot fixes
+
+
 ## 0.1.7 (2026-01-06)
 * Fixed check & bot errors
 * Dependencies updated
 * Removed deprecated async functions
-
 
 ## 0.1.6 (2025-03-10)
 * Dependencies updated
