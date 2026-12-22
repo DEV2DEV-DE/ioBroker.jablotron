@@ -35,7 +35,7 @@ Report any bug, issue or request as a GitHub-Issue: https://github.com/DEV2DEV-D
 https://www.jablotron.com/de/katalog-produktu/alarme/jablotron-100/
 
 ## Changelog
-### **WORK IN PROGRESS**
+### 0.1.12 (2026-12-22)
 * Downgrade dependency for node
 
 ### 0.1.11 (2026-12-22)
@@ -49,11 +49,6 @@ https://www.jablotron.com/de/katalog-produktu/alarme/jablotron-100/
 
 ### 0.1.8 (2026-01-20)
 * New release including dependabot fixes
-
-### 0.1.7 (2026-01-06)
-* Fixed check & bot errors
-* Dependencies updated
-* Removed deprecated async functions
 
 [Older changelogs can be found there](CHANGELOG_OLD.md)
 

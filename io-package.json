@@ -1,8 +1,21 @@
 {
   "common": {
     "name": "jablotron",
-    "version": "0.1.11",
+    "version": "0.1.12",
     "news": {
+      "0.1.12": {
+        "en": "Downgrade dependency for node",
+        "de": "Abhängigkeit für Node herabstufen",
+        "ru": "Зависимость узла от пониженной версии",
+        "pt": "Reduza a dependência do nó",
+        "nl": "Afhankelijkheid voor de downgrade voor node",
+        "fr": "Rétrograder la dépendance au nœud",
+        "it": "Rallenta la dipendenza del nodo",
+        "es": "Reducir la dependencia del nodo",
+        "pl": "Zmniejsz zależność węzła",
+        "uk": "Зниження залежності для вузла",
+        "zh-cn": "降级节点的依赖关系"
+      },
       "0.1.11": {
         "en": "Cleaning up",
         "de": "Aufräumen",
@@ -80,19 +93,6 @@
         "pl": "Aktualizacja do ESlint 9",
         "uk": "Оновлення до ESlint 9",
         "zh-cn": "更新到 Eslint 9"
-      },
-      "0.1.4": {
-        "en": "Updated dependencies",
-        "de": "Aktualisierte Abhängigkeiten",
-        "ru": "Обновленные зависимости",
-        "pt": "Dependências atualizadas",
-        "nl": "Bijgewerkte afhankelijkheden",
-        "fr": "Dépendances actualisées",
-        "it": "Dipendenze aggiornate",
-        "es": "Dependencias actualizadas",
-        "pl": "Aktualizacja zależności",
-        "uk": "Оновлені залежності",
-        "zh-cn": "更新的依赖关系"
       }
     },
     "titleLang": {
