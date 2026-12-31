@@ -62,7 +62,7 @@ https://www.jablotron.com/de/katalog-produktu/alarme/jablotron-100/
 ## License
 MIT License
 
-Copyright (c) 2025-2026 DEV2DEV-DE
+Copyright (c) 2025-2027 DEV2DEV-DE
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
